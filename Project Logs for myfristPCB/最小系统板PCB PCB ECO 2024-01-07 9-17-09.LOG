@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=PB12 Pin=X2-3
+Removed Pin From Net: NetName=PB13 Pin=X2-4
+Removed Pin From Net: NetName=PB15 Pin=X2-6
+Removed Pin From Net: NetName=PA8 Pin=X2-7
+Added Pin To Net: NetName=PA8 Pin=X2-3
+Added Pin To Net: NetName=PB15 Pin=X2-4
+Added Pin To Net: NetName=PB13 Pin=X2-6
+Added Pin To Net: NetName=PB12 Pin=X2-7

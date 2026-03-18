@@ -1,0 +1,6 @@
+Added Component: Designator=P1(排针1x4)
+Added Pin To Net: NetName=VCC33 Pin=P1-1
+Added Pin To Net: NetName=SWDIO Pin=P1-2
+Added Pin To Net: NetName=SWDCLK Pin=P1-3
+Added Pin To Net: NetName=GND Pin=P1-4
+Added Member To Class: ClassName=最小系统板原理图 Member=Component P1 排针1x4

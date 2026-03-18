@@ -1,0 +1,28 @@
+Added Component: Designator=X1(排针1x12)
+Added Component: Designator=X2(排针1x12)
+Added Pin To Net: NetName=GND Pin=X1-1
+Added Pin To Net: NetName=VCC5 Pin=X1-2
+Added Pin To Net: NetName=PB15 Pin=X1-3
+Added Pin To Net: NetName=PB14 Pin=X1-4
+Added Pin To Net: NetName=PB13 Pin=X1-5
+Added Pin To Net: NetName=PA8 Pin=X1-6
+Added Pin To Net: NetName=PA7 Pin=X1-7
+Added Pin To Net: NetName=PA6 Pin=X1-8
+Added Pin To Net: NetName=PA5 Pin=X1-9
+Added Pin To Net: NetName=PA4 Pin=X1-10
+Added Pin To Net: NetName=PA1 Pin=X1-11
+Added Pin To Net: NetName=PA0 Pin=X1-12
+Added Pin To Net: NetName=GND Pin=X2-1
+Added Pin To Net: NetName=VCC33 Pin=X2-2
+Added Pin To Net: NetName=PB0 Pin=X2-3
+Added Pin To Net: NetName=PB1 Pin=X2-4
+Added Pin To Net: NetName=PB5 Pin=X2-5
+Added Pin To Net: NetName=PB6 Pin=X2-6
+Added Pin To Net: NetName=PB7 Pin=X2-7
+Added Pin To Net: NetName=PB8 Pin=X2-8
+Added Pin To Net: NetName=PB9 Pin=X2-9
+Added Pin To Net: NetName=PB10 Pin=X2-10
+Added Pin To Net: NetName=PB11 Pin=X2-11
+Added Pin To Net: NetName=PB12 Pin=X2-12
+Added Member To Class: ClassName=最小系统板原理图 Member=Component X1 排针1x12
+Added Member To Class: ClassName=最小系统板原理图 Member=Component X2 排针1x12
